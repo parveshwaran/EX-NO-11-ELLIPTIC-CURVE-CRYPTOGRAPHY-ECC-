@@ -1,7 +1,7 @@
 # EX-NO-11-ELLIPTIC-CURVE-CRYPTOGRAPHY-ECC
 
-### Name: RANJEN MUNUSWAMY K B
-### Register Number: 212225040331
+### Name: PARVESHWARAN R
+### Register Number: 212225040295
 ### Date: 01-12-2026
 
 ## Aim:
